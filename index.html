@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sri Vinayak Irrigation Pvt Ltd</title>
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>SRI VINAYAK IRRIGATION PVT LTD</h1>
+
+        <h2>Internship Verification</h2>
+
+        <input type="text" id="name" placeholder="Enter Name">
+
+        <input type="text" id="code" placeholder="Enter Learner Code">
+
+        <button onclick="verifyCertificate()">
+            Verify Certificate
+        </button>
+
+        <div id="result" class="hidden">
+
+            <h3>Verification Successful</h3>
+
+            <p><strong>Name:</strong> Megha Saxena</p>
+
+            <p><strong>College:</strong> University Maharani College Jaipur</p>
+
+            <p><strong>Learner Code:</strong> 390625</p>
+
+            <p><strong>Internship Tenure:</strong> 3 Weeks</p>
+
+            <p><strong>Duration:</strong> 4 May 2026 to 24 May 2026</p>
+
+            <p><strong>Program/Course:</strong> Data Management and Social Media Management</p>
+
+        </div>
+
+        <div id="error" class="hidden error">
+            Invalid Name or Learner Code
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
